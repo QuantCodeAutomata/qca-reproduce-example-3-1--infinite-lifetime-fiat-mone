@@ -1,0 +1,3 @@
+interval_index,theta_lo,theta_hi,inf_exp,sup_exp,beta_0,residual_I,infi_sm_holds
+1,1/5,2/5,7/10,9/10,1,3/10,True
+2,1/2,7/10,1,6/5,1,0,True

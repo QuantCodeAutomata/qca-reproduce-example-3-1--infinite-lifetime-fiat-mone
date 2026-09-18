@@ -1,0 +1,4 @@
+K,C_E_star,C_A_star,S_star,beta,upper_bound,lower_bound_ok,upper_bound_ok,bounds_ok
+1.5,0.852,0.852,1.868,0.132,0.984,True,True,True
+2.0,0.456,0.456,1.868,0.132,0.588,True,True,True
+2.5,0.252,0.252,1.868,0.132,0.384,True,True,True

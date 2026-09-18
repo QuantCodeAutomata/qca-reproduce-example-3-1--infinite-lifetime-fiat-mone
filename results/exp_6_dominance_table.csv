@@ -1,0 +1,6 @@
+model,hat_S_0,S_star,beta_0,violated
+bubble_market,2.0,1.0,1.0,True
+no_dominance_market,1.0,1.0,0.0,False
+bubble_beta_0.5,1.5,1.0,0.5,True
+bubble_beta_1.0,2.0,1.0,1.0,True
+bubble_beta_1.5,2.5,1.0,1.5,True

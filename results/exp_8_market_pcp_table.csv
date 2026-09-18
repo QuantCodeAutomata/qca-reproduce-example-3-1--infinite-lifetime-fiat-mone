@@ -1,0 +1,6 @@
+label,hat_S,K,C,P,F,gap,parity_ok,description
+Case 1 — compliant,2.0,1.5,1.0,0.5,0.5,0.0,True,Parity satisfied — no dominance violation
+Case 2 — violated (C overpriced),2.0,1.5,1.2,0.5,0.5,0.19999999999999996,False,Call overpriced: C-P=0.7000 > F=0.5000; dominance via long fwd+short call+long put
+Case 3 — compliant,3.0,2.0,1.5,0.5,1.0,0.0,True,Parity satisfied — no dominance violation
+Case 4 — violated (C overpriced),3.0,2.0,1.8,0.5,1.0,0.30000000000000004,False,Call overpriced: C-P=1.3000 > F=1.0000; dominance via long fwd+short call+long put
+Case 5 — compliant,1.5,1.0,0.6,0.1,0.5,0.0,True,Parity satisfied — no dominance violation
